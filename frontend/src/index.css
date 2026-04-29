@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Bump base font size by ~6% so all rem-based Tailwind text scales up proportionally.
+   text-sm  (0.875rem) → ~0.93rem  ✓ clearly readable
+   text-base (1rem)    → ~1.06rem  ✓ comfortable body text
+   text-lg  (1.125rem) → ~1.19rem  ✓ slightly larger headings
+   text-xl  (1.25rem)  → ~1.33rem  ✓ section titles
+   text-2xl (1.5rem)   → ~1.59rem  ✓ card values
+   text-3xl (1.875rem) → ~1.99rem  ✓ page headings
+*/
+:root {
+  font-size: 106%;
+}

@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Rajdhani:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/*
+  Soft Minimalist — neutral warm-white background, slate cards
+  Background : #f8fafc  (slate-50)
+  Surface    : #ffffff  (white cards)
+  Border     : #e2e8f0  (slate-200)
+  Text-1     : #0f172a  (slate-900)
+  Text-2     : #475569  (slate-600)
+  Text-3     : #94a3b8  (slate-400)
+  Accent     : #6366f1  (indigo-500)
+  Income     : #10b981  (emerald-500)
+  Expense    : #f43f5e  (rose-500)
+*/
+
+:root {
+  --bg:      #c4f2ee;
+  --surface: #ffffff;
+  --border:  #b2e8e3;
+  --text-1:  #0f172a;
+  --text-2:  #1e293b;
+  --text-3:  #334155;
+  --accent:  #6366f1;
+  --income:  #10b981;
+  --expense: #f43f5e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background-color: #d7faf7;
+  color: var(--text-1);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+  min-height: 100vh;
+}
+
+input, select, textarea {
+  color: #1e293b;
+  background-color: #ffffff;
+  font-family: inherit;
+}
+
+/* Force dark text everywhere — overrides any inherited light colors */
+p, span, h1, h2, h3, h4, h5, h6, label, td, th, li, a {
+  color: inherit;
+}
+
+.card-3d, .card-3d * {
+  --tw-text-opacity: 1;
+}
+
+/* card-3d — white card with clear shadow */
+.card-3d {
+  background: #ffffff;
+  border: 1px solid #d1faf6;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08), 0 8px 24px rgba(0,0,0,0.06);
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+.card-3d:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1), 0 12px 32px rgba(0,0,0,0.08);
+  transform: translateY(-1px);
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar { width: 4px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+.custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
